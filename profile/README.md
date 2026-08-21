@@ -1,68 +1,89 @@
-# FoundrySoft
+<div align="center">
 
-**We build AI agents that are still running a year later.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FoundrySoftHQ/.github/main/assets/logo-dark.png">
+  <img src="https://raw.githubusercontent.com/FoundrySoftHQ/.github/main/assets/logo-light.png" alt="FoundrySoft" width="300">
+</picture>
 
-An AI engineering studio in Chennai, India, working with teams across the US, UK,
-Europe, and India. We build production AI: agents, retrieval systems, document
-automation, and the evaluation and cost work that decides whether any of it
-survives contact with real traffic.
+### Technical engineering for the AI age
 
-Most of what we do is client work in private repos. What is public here is the
-part we think is worth reading.
+Production software and AI systems, built in Chennai for teams worldwide.
 
-## Open source agents
+<a href="https://foundrysoft.co"><img src="https://img.shields.io/badge/foundrysoft.co-0F1115?style=flat-square&logo=vercel&logoColor=white" alt="Website"></a>
+<a href="https://foundrysoft.co/blog"><img src="https://img.shields.io/badge/Blog-0EA5E9?style=flat-square" alt="Blog"></a>
+<a href="https://foundrysoft.co/services"><img src="https://img.shields.io/badge/What%20we%20do-FF0000?style=flat-square" alt="Services"></a>
 
-Five vertical AI copilots. Each one solves a specific, boring, expensive problem
-for a specific trade, and each one runs entirely in your own deployment. No
-account, no signup, no SaaS in the middle.
+</div>
 
-| Repo | What it does | Built for |
-|---|---|---|
-| [**agent-for-logistics**](https://github.com/FoundrySoftHQ/agent-for-logistics) | Vet a freight carrier in 15 seconds instead of 10 minutes across four tabs | Brokers, 3PLs, small carriers |
-| [**agent-for-field-service**](https://github.com/FoundrySoftHQ/agent-for-field-service) | Catches the 30% markup mistaken for 30% margin, a 7 point leak on every job | HVAC, plumbing, electrical, roofing |
-| [**agent-for-accounting**](https://github.com/FoundrySoftHQ/agent-for-accounting) | Reconciles a month of bank and ledger CSVs down to the lines needing a decision | Small firms, bookkeepers, fractional CFOs |
-| [**agent-for-insurance**](https://github.com/FoundrySoftHQ/agent-for-insurance) | Coverage position with clause citations in 2 minutes, not 45 | Independent adjusters, claims consultants |
-| [**agent-for-agencies**](https://github.com/FoundrySoftHQ/agent-for-agencies) | Turns discovery notes into a defensible SOW with the scope traps named | Agency owners and operations leads |
+---
 
-### What they have in common
+We are a software factory. Teams bring us a problem, we bring senior engineers,
+and something works in production in weeks rather than quarters.
 
-Every one of them refuses to do something.
+A lot of that work is AI now, because that is where the interesting problems
+are. The rest is ordinary software done properly, which turns out to be what
+decides whether the AI part ever ships.
 
-The insurance agent will not state a coverage conclusion without citing a clause
-from the policy you uploaded. The agency agent will not write a statement of work
-without exclusions. The accounting agent will not give tax advice. The logistics
-agent shows you the reason behind every red flag, so you can defend the call to
-your customer.
+## 🏭 What we build
 
-That is deliberate. An agent that will confidently answer anything is easy to
-build and impossible to trust. The interesting engineering is in the refusals:
-what the thing declines to do, and what it insists on showing you first.
+|  |  |
+|---|---|
+| 🤖 **AI agents and automation** | Agents that run real workloads, with evaluation, tracing, scoped permissions, and a human in the path where it matters. |
+| 🔍 **Retrieval and search** | RAG and enterprise search that returns the right document, with citations that resolve to something a person can open. |
+| 📄 **Document and data pipelines** | Contracts, invoices, claims, and forms turned into structured data your existing systems can act on. |
+| 🧩 **Custom software** | Platforms, internal tools, and the systems no off-the-shelf product fits, because they are how you actually work. |
+| 📱 **Web and mobile products** | Next.js, React Native, and Flutter. Zero to one, or the version after the one that stopped scaling. |
+| 🛠️ **Platform and modernisation** | Legacy integration, migrations, and the plumbing that makes everything above reach your real systems. |
 
-## How they are built
+## ⚙️ How we work
 
-[eve](https://eve.dev) for the durable agent loop, the Vercel AI SDK underneath,
-Next.js on top. MIT licensed, Node 24 or later.
+**📏 Numbers before code.** We measure the process first: volume, time per case,
+error cost. About a third of the time the arithmetic kills the idea, and finding
+that out in an afternoon is a good week's work.
 
-Each README has a deploy button that puts a copy in your own Vercel project in
-about two minutes, or clone it and run `npm run dev`. Nothing leaves your
-deployment except the model calls you are paying for.
+**📅 Weekly demos on real data.** You see working software every week and can
+change direction before it gets expensive to.
 
-## Writing
+**👤 Senior engineers only.** The people on the call write the code. No account
+manager in between and no juniors hidden on the invoice.
+
+**🔑 You own everything.** Code, prompts, evaluation sets, and traces, assigned
+to you from day one. Taking the keys back should be a decision, not a
+negotiation.
+
+## 🧪 In the open
+
+We open source the agents we build for our own operations and for trades we know
+well. They share one design rule: every one of them refuses to do something.
+
+An agent that will confidently answer anything is easy to build and impossible to
+trust. The interesting engineering is in the refusals, in what the thing declines
+to do and what it insists on showing you first.
+
+All MIT licensed, all deployable into your own infrastructure, no SaaS in the
+middle. Have a look through the
+[repositories](https://github.com/orgs/FoundrySoftHQ/repositories).
+
+## ✍️ Writing
 
 We publish what we learn at [foundrysoft.co/blog](https://foundrysoft.co/blog),
 mostly about the parts of AI engineering nobody puts in a demo.
 
-- [Your Agent's Real Unit Cost Is Per Completed Task](https://foundrysoft.co/blog/cost-per-completed-task-agent-economics)
-- [Long-Horizon Agents Are Batch Jobs. Build Them Like It.](https://foundrysoft.co/blog/long-horizon-agents-checkpoint-resume)
-- [When Not to Build a Multi-Agent System](https://foundrysoft.co/blog/when-not-to-build-multi-agent-system)
-- [Why 40% of Agentic AI Projects Get Canceled](https://foundrysoft.co/blog/why-agentic-ai-projects-get-canceled)
+- 💸 [Your Agent's Real Unit Cost Is Per Completed Task](https://foundrysoft.co/blog/cost-per-completed-task-agent-economics)
+- ⏱️ [Long-Horizon Agents Are Batch Jobs. Build Them Like It.](https://foundrysoft.co/blog/long-horizon-agents-checkpoint-resume)
+- 🧠 [When Not to Build a Multi-Agent System](https://foundrysoft.co/blog/when-not-to-build-multi-agent-system)
+- 📉 [Why 40% of Agentic AI Projects Get Canceled](https://foundrysoft.co/blog/why-agentic-ai-projects-get-canceled)
 
 Every page on the site also answers as markdown. Append `.md` to any URL, or send
 `Accept: text/markdown`, and you get the page without the layout.
 
-## Work with us
+## 🤝 Work with us
 
 We take on a small number of builds at a time, and we will tell you when the
 arithmetic does not justify one.
 
-[foundrysoft.co](https://foundrysoft.co) &nbsp;·&nbsp; [What we do](https://foundrysoft.co/services) &nbsp;·&nbsp; [Blog](https://foundrysoft.co/blog)
+<div align="center">
+
+**[foundrysoft.co](https://foundrysoft.co)** &nbsp;·&nbsp; [What we do](https://foundrysoft.co/services) &nbsp;·&nbsp; [Blog](https://foundrysoft.co/blog) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/company/foundrysoft)
+
+</div>
